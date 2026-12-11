@@ -5,7 +5,7 @@
     "jsr:@b-fuze/deno-dom@0.1.49": "0.1.49",
     "jsr:@std/assert@*": "1.0.13",
     "jsr:@std/internal@^1.0.6": "1.0.6",
-    "npm:gamla@124.0.0": "124.0.0",
+    "npm:gamla@135.0.0": "135.0.0",
     "npm:html-entities@*": "2.6.0",
     "npm:html-entities@2.6.0": "2.6.0",
     "npm:js-sha256@*": "0.11.0",
@@ -28,6 +28,16 @@
     }
   },
   "npm": {
+    "@deno/shim-deno-test@0.5.0": {
+      "integrity": "sha512-4nMhecpGlPi0cSzT67L+Tm+GOJqvuk8gqHBziqcUQOarnuIax1z96/gJHCSIz2Z0zhxE6Rzwb3IZXPtFh51j+w=="
+    },
+    "@deno/shim-deno@0.18.2": {
+      "integrity": "sha512-oQ0CVmOio63wlhwQF75zA4ioolPvOwAoK0yuzcS5bDC1JUvH3y1GS8xPh8EOpcoDQRU4FTG8OQfxhpR+c6DrzA==",
+      "dependencies": [
+        "@deno/shim-deno-test",
+        "which"
+      ]
+    },
     "boolbase@1.0.0": {
       "integrity": "sha512-JZOSA7Mo9sNGB8+UjSgzdLtokWAky1zbztM3WRLCbZ70/3cTANmQmOdR7y2g+J0e2WXywy1yS468tY+IruqEww=="
     },
@@ -72,9 +82,10 @@
     "entities@4.5.0": {
       "integrity": "sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw=="
     },
-    "gamla@124.0.0": {
-      "integrity": "sha512-LYU7xy9QlSpmtdXtphxeGb0XlFXGbYkYcUUXSWNLu4CZjHQnyFAecp0U6fwGP0byTsgrQPsn74WrRCOU/pCU0g==",
+    "gamla@135.0.0": {
+      "integrity": "sha512-gEo3QKndI09WfX71IB5Yiz/ql7wPNxRUmOqMsrPTVqKLHaLy/iiTQ5o8ZXvdZKqRbN74C+0w9ZlyIS8Ua3GUoA==",
       "dependencies": [
+        "@deno/shim-deno",
         "stable-hash"
       ]
     },
@@ -84,6 +95,9 @@
     },
     "html-entities@2.6.0": {
       "integrity": "sha512-kig+rMn/QOVRvr7c86gQ8lWXq+Hkv6CbAH1hLu+RG338StTpE8Z0b44SDVaqVu7HGKf27frdmUYEs9hTUX/cLQ=="
+    },
+    "isexe@3.1.5": {
+      "integrity": "sha512-6B3tLtFqtQS4ekarvLVMZ+X+VlvQekbe4taUkf/rhVO3d/h0M2rfARm/pXLcPEsjjMsFgrFgSrhQIxcSVrBz8w=="
     },
     "js-sha256@0.11.0": {
       "integrity": "sha512-6xNlKayMZvds9h1Y1VWc0fQHQ82BxTXizWPEtEeGvmOUYpBRy4gbWroHLpzowe6xiQhHpelCQiE7HEdznyBL9Q=="
@@ -103,6 +117,13 @@
     },
     "stable-hash@0.0.4": {
       "integrity": "sha512-LjdcbuBeLcdETCrPn9i8AYAZ1eCtu4ECAWtP7UleOiZ9LzVxRzzUZEoZ8zB24nhkQnDWyET0I+3sWokSDS3E7g=="
+    },
+    "which@4.0.0": {
+      "integrity": "sha512-GlaYyEb07DPxYCKhKzplCWBJtvxZcZMrL+4UkrTSJHHPyZU4mYYTv3qaOe77H7EODLSSopAUFAc6W8U4yqvscg==",
+      "dependencies": [
+        "isexe"
+      ],
+      "bin": true
     }
   },
   "remote": {
@@ -164,7 +185,7 @@
   "workspace": {
     "dependencies": [
       "jsr:@std/assert@*",
-      "npm:gamla@124.0.0",
+      "npm:gamla@135.0.0",
       "npm:html-entities@2.6.0",
       "npm:node-html-parser@7.0.1"
     ]

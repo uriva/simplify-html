@@ -3,7 +3,7 @@
   "version": "0.0.4",
   "exports": "./src/index.ts",
   "imports": {
-    "gamla": "npm:gamla@124.0.0",
+    "gamla": "npm:gamla@135.0.0",
     "std-assert": "jsr:@std/assert",
     "node-html-parser": "npm:node-html-parser@7.0.1",
     "html-entities": "npm:html-entities@2.6.0"
